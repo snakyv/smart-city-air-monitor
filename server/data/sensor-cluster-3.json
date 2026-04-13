@@ -1,0 +1,65 @@
+{
+  "cluster": "green-sector",
+  "readings": [
+    {
+      "sensorId": "S-301",
+      "district": "Green Hills",
+      "timestamp": "2026-04-12T08:00:00",
+      "co": 1.8,
+      "no2": 15,
+      "so2": 7,
+      "o3": 55,
+      "pm25": 9
+    },
+    {
+      "sensorId": "S-301",
+      "district": "Green Hills",
+      "timestamp": "2026-04-12T10:00:00",
+      "co": 1.9,
+      "no2": 16,
+      "so2": 7.5,
+      "o3": 58,
+      "pm25": 10
+    },
+    {
+      "sensorId": "S-301",
+      "district": "Green Hills",
+      "timestamp": "2026-04-12T12:00:00",
+      "co": 2.0,
+      "no2": 17,
+      "so2": 8,
+      "o3": 60,
+      "pm25": 10.5
+    },
+    {
+      "sensorId": "S-302",
+      "district": "Industrial",
+      "timestamp": "2026-04-12T08:00:00",
+      "co": 7.5,
+      "no2": 50,
+      "so2": 23,
+      "o3": 114,
+      "pm25": 33
+    },
+    {
+      "sensorId": "S-302",
+      "district": "Industrial",
+      "timestamp": "2026-04-12T10:00:00",
+      "co": 7.9,
+      "no2": 55,
+      "so2": 25,
+      "o3": 121,
+      "pm25": 35
+    },
+    {
+      "sensorId": "S-302",
+      "district": "Industrial",
+      "timestamp": "2026-04-12T12:00:00",
+      "co": 8.4,
+      "no2": 59,
+      "so2": 27,
+      "o3": 128,
+      "pm25": 39
+    }
+  ]
+}

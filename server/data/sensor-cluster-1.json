@@ -1,0 +1,65 @@
+{
+  "cluster": "north-sector",
+  "readings": [
+    {
+      "sensorId": "S-101",
+      "district": "Central",
+      "timestamp": "2026-04-12T08:00:00",
+      "co": 4.2,
+      "no2": 32,
+      "so2": 14,
+      "o3": 76,
+      "pm25": 19
+    },
+    {
+      "sensorId": "S-101",
+      "district": "Central",
+      "timestamp": "2026-04-12T10:00:00",
+      "co": 4.8,
+      "no2": 36,
+      "so2": 16,
+      "o3": 81,
+      "pm25": 22
+    },
+    {
+      "sensorId": "S-101",
+      "district": "Central",
+      "timestamp": "2026-04-12T12:00:00",
+      "co": 5.2,
+      "no2": 38,
+      "so2": 17,
+      "o3": 85,
+      "pm25": 24
+    },
+    {
+      "sensorId": "S-102",
+      "district": "Riverside",
+      "timestamp": "2026-04-12T08:00:00",
+      "co": 2.1,
+      "no2": 18,
+      "so2": 8,
+      "o3": 60,
+      "pm25": 11
+    },
+    {
+      "sensorId": "S-102",
+      "district": "Riverside",
+      "timestamp": "2026-04-12T10:00:00",
+      "co": 2.3,
+      "no2": 19,
+      "so2": 9,
+      "o3": 64,
+      "pm25": 12
+    },
+    {
+      "sensorId": "S-102",
+      "district": "Riverside",
+      "timestamp": "2026-04-12T12:00:00",
+      "co": 2.5,
+      "no2": 21,
+      "so2": 10,
+      "o3": 68,
+      "pm25": 14
+    }
+  ]
+}

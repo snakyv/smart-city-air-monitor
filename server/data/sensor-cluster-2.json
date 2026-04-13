@@ -1,0 +1,65 @@
+{
+  "cluster": "industrial-sector",
+  "readings": [
+    {
+      "sensorId": "S-201",
+      "district": "Industrial",
+      "timestamp": "2026-04-12T08:00:00",
+      "co": 7.8,
+      "no2": 52,
+      "so2": 24,
+      "o3": 118,
+      "pm25": 34
+    },
+    {
+      "sensorId": "S-201",
+      "district": "Industrial",
+      "timestamp": "2026-04-12T10:00:00",
+      "co": 8.1,
+      "no2": 58,
+      "so2": 26,
+      "o3": 126,
+      "pm25": 37
+    },
+    {
+      "sensorId": "S-201",
+      "district": "Industrial",
+      "timestamp": "2026-04-12T12:00:00",
+      "co": 8.7,
+      "no2": 61,
+      "so2": 29,
+      "o3": 132,
+      "pm25": 42
+    },
+    {
+      "sensorId": "S-202",
+      "district": "Central",
+      "timestamp": "2026-04-12T08:00:00",
+      "co": 4.4,
+      "no2": 34,
+      "so2": 15,
+      "o3": 78,
+      "pm25": 20
+    },
+    {
+      "sensorId": "S-202",
+      "district": "Central",
+      "timestamp": "2026-04-12T10:00:00",
+      "co": 4.9,
+      "no2": 37,
+      "so2": 16,
+      "o3": 82,
+      "pm25": 23
+    },
+    {
+      "sensorId": "S-202",
+      "district": "Central",
+      "timestamp": "2026-04-12T12:00:00",
+      "co": 5.3,
+      "no2": 39,
+      "so2": 18,
+      "o3": 86,
+      "pm25": 25
+    }
+  ]
+}
